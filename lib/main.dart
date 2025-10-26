@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:my_verify_status/Feature/home/home_screen.dart';
-import 'package:my_verify_status/Feature/verify_status/cubit/verify_status_cubit.dart';
-import 'package:my_verify_status/Feature/verify_status/view/verify_status_screen.dart';
+import 'package:my_verify_status/screens/home/home_screen.dart';
+import 'package:my_verify_status/screens/verify_status/verify_status_screen.dart';
 
 void main() {
   runApp(const MyApp());
